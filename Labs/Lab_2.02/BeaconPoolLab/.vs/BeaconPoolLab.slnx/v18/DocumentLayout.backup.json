@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beaconpool.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Beaconpool.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\BeaconPool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\BeaconPool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Receiver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Receiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Beacon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB68A151-5FBD-4A20-B168-6DFD91249110}|BeaconPoolLab\\BeaconPoolLab.vcxproj|solutionrelative:BeaconPoolLab\\Beacon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Main.cpp",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Main.cpp",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Main.cpp",
+              "RelativeToolTip": "BeaconPoolLab\\Main.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T16:46:23.414Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Beaconpool.cpp",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beaconpool.cpp",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Beaconpool.cpp",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beaconpool.cpp",
+              "RelativeToolTip": "BeaconPoolLab\\Beaconpool.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T16:46:14.427Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BeaconPool.h",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\BeaconPool.h",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\BeaconPool.h",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\BeaconPool.h",
+              "RelativeToolTip": "BeaconPoolLab\\BeaconPool.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T16:46:00.019Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Receiver.cpp",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.cpp",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Receiver.cpp",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.cpp",
+              "RelativeToolTip": "BeaconPoolLab\\Receiver.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T16:45:48.866Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Receiver.h",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.h",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Receiver.h",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Receiver.h",
+              "RelativeToolTip": "BeaconPoolLab\\Receiver.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T16:45:36.382Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Beacon.cpp",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.cpp",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Beacon.cpp",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.cpp",
+              "RelativeToolTip": "BeaconPoolLab\\Beacon.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T16:45:22.732Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Beacon.h",
+              "DocumentMoniker": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.h",
+              "RelativeDocumentMoniker": "BeaconPoolLab\\Beacon.h",
+              "ToolTip": "C:\\Users\\krist\\Desktop\\OOP labs\\OO-Programming\\Labs\\Lab_2.02\\BeaconPoolLab\\BeaconPoolLab\\Beacon.h",
+              "RelativeToolTip": "BeaconPoolLab\\Beacon.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T16:45:10.219Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
