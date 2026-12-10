@@ -1,6 +1,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.7.11919.86
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DispatchAudit", "DispatchAudit.vcxproj", "{9260A4E7-79F2-5593-A5BF-AA151CF85155}"
 EndProject
@@ -19,6 +19,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {3017C945-5CC8-469C-912A-7FA2749BBB4E}
+		SolutionGuid = {00915347-52F8-4FBD-9ADD-BEC8F07D6187}
 	EndGlobalSection
 EndGlobal

@@ -1,127 +1,180 @@
 // Write your own implementation for the published practical specification.
+
 #include "Dispatch.h"
 #include <iostream>
-#include <string>
 #include <fstream>
+#include <string>
+#include <limits>
 
 int main()
 {
-    std::string depotName;
-    int units;
+    Dispatch::printHeading();
 
+    std::string depotName;
+    int requestedUnits = 0;
+
+    // Read the full depot name.
     std::cout << "Enter depot name: ";
+
     if (!std::getline(std::cin, depotName))
     {
-        std::cerr << "Input ended." << std::endl;
+        std::cerr << "Error: Unable to read depot name.\n";
         return 1;
     }
 
-    std::cout << "Enter units: ";
-
-    while (!(std::cin >> units) || units < 0 || units > 60)
+    // Repeat until a valid request is entered.
+    while (true)
     {
-        if (std::cin.eof())
+        std::cout << "Enter requested units (0-60): ";
+
+        if (!(std::cin >> requestedUnits))
         {
-            std::cerr << "Input ended." << std::endl;
-            return 1;
+            if (std::cin.eof() || std::cin.bad())
+            {
+                std::cerr << "Error: Input unavailable.\n";
+                return 1;
+            }
+
+            std::cin.clear();
+            std::cin.ignore(
+                std::numeric_limits<std::streamsize>::max(), '\n');
+
+            std::cout << "Invalid input. Try again.\n";
+            continue;
         }
 
-        std::cin.clear();
-        std::cin.ignore(1000, '\n');
+        // Discard the remaining characters.
+        std::cin.ignore(
+            std::numeric_limits<std::streamsize>::max(), '\n');
 
-        std::cout << "Enter units: ";
+        if (requestedUnits >= 0 && requestedUnits <= 60)
+        {
+            break;
+        }
+
+        std::cout << "Request must be between 0 and 60.\n";
     }
 
-    std::cin.ignore(1000, '\n');
-
+    // Open the batch file.
     std::ifstream file("batches.txt");
 
-    if (!file)
+    if (!file.is_open())
     {
-        std::cerr << "Could not open batches.txt." << std::endl;
+        std::cerr << "Error: Unable to open batches.txt.\n";
         return 1;
     }
 
     int batchCount = 0;
-    int stockTotal = 0;
+    int totalStock = 0;
     int lowBatchCount = 0;
-    int batch;
+    int batchValue = 0;
 
-    while (file >> batch)
+    // Read and validate all batches.
+    while (true)
     {
+        file >> std::ws;
+
+        if (file.bad())
+        {
+            std::cerr << "Error: File read failure.\n";
+            return 1;
+        }
+
+        if (file.eof())
+        {
+            break;
+        }
+
+        if (!(file >> batchValue))
+        {
+            if (file.bad())
+            {
+                std::cerr << "Error: File read failure.\n";
+            }
+            else
+            {
+                std::cerr << "Error: Invalid batch data.\n";
+            }
+
+            return 1;
+        }
+
+        if (batchValue < 0 || batchValue > 40)
+        {
+            std::cerr << "Error: Invalid batch data (range).\n";
+            return 1;
+        }
+
         batchCount++;
 
         if (batchCount > 12)
         {
-            std::cerr << "Too many batches." << std::endl;
+            std::cerr << "Error: Invalid batch data (count).\n";
             return 1;
         }
 
-        if (batch < 0 || batch > 40)
-        {
-            std::cerr << "Invalid batch data." << std::endl;
-            return 1;
-        }
+        totalStock += batchValue;
 
-        stockTotal = stockTotal + batch;
-
-        if (batch < 10)
+        if (batchValue < 10)
         {
             lowBatchCount++;
         }
     }
 
-    if (!file.eof())
-    {
-        std::cerr << "Invalid batch data." << std::endl;
-        return 1;
-    }
-
     if (batchCount == 0)
     {
-        std::cerr << "No batches found." << std::endl;
+        std::cerr << "Error: No batch entries found.\n";
         return 1;
     }
 
-    int totalStock = stockTotal;
+    // Dispatch only the available stock.
+    int dispatchedUnits = requestedUnits;
+
+    if (dispatchedUnits > totalStock)
+    {
+        dispatchedUnits = totalStock;
+    }
+
     int availableStock = totalStock;
     int dispatchCount = 0;
 
-    int dispatched = units;
-
-    if (dispatched > totalStock)
-    {
-        dispatched = totalStock;
-    }
-
+    // Select and update the available stock.
     int* selectedQuantity = &availableStock;
 
-    *selectedQuantity = *selectedQuantity - dispatched;
+    *selectedQuantity -= dispatchedUnits;
 
+    // Retarget the pointer to the dispatch counter.
     selectedQuantity = &dispatchCount;
 
-    if (dispatched > 0)
+    if (dispatchedUnits > 0)
     {
-        *selectedQuantity = *selectedQuantity + 1;
+        (*selectedQuantity)++;
     }
 
+    // Reset the pointer safely.
     selectedQuantity = nullptr;
 
+    // Display the final report.
+    std::cout << "\nDispatch Report\n";
+    std::cout << "---------------\n";
+    std::cout << "Depot: " << depotName << '\n';
+    std::cout << "Batches: " << batchCount << '\n';
+    std::cout << "Low batches: " << lowBatchCount << '\n';
+    std::cout << "Original stock: " << totalStock << '\n';
+    std::cout << "Requested units: " << requestedUnits << '\n';
+    std::cout << "Dispatched units: " << dispatchedUnits << '\n';
+    std::cout << "Remaining stock: " << availableStock << '\n';
+    std::cout << "Dispatch count: " << dispatchCount << '\n';
+
+    // Check the pointer before dereferencing.
     if (selectedQuantity == nullptr)
     {
-        std::cout << "Nothing is selected." << std::endl;
+        std::cout << "No quantity selected.\n";
     }
-
-    std::cout << "Depot: " << depotName << std::endl;
-    std::cout << "Batches: " << batchCount << std::endl;
-    std::cout << "Low batches: " << lowBatchCount << std::endl;
-    std::cout << "Original stock: " << totalStock << std::endl;
-    std::cout << "Requested units: " << units << std::endl;
-    std::cout << "Dispatched units: " << dispatched << std::endl;
-    std::cout << "Remaining stock: " << availableStock << std::endl;
-    std::cout << "Dispatch count: " << dispatchCount << std::endl;
-
-    Dispatch::printHeading();
+    else
+    {
+        std::cout << *selectedQuantity << '\n';
+    }
 
     return 0;
 }
