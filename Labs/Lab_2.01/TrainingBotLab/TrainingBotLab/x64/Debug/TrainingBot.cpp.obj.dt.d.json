@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\krist\\desktop\\oop labs\\oo-programming\\labs\\lab_2.01\\trainingbotlab\\trainingbotlab\\trainingbot.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\krist\\desktop\\oop labs\\oo-programming\\labs\\lab_2.01\\trainingbotlab\\trainingbotlab\\trainingbot.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
